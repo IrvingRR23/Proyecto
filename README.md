@@ -43,11 +43,5 @@ También sirve como práctica para reforzar mis habilidades en **HTML y CSS**, f
 
 ---
 
-##  Vista previa  
-
-> *(Puedes abrir el archivo `index.html` en tu navegador para explorar el proyecto completo.)*  
-
----
-
  _Última actualización: 2 de octubre de 2025_  
  _Desarrollado por **Irving Rodríguez Rodríguez**_
